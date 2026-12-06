@@ -1,3 +1,5 @@
+## [1.3.5](https://github.com/icco/[secure]/compare/v1.3.4...v1.3.5) (2026-12-06)
+
 ## [1.3.4](https://github.com/icco/[secure]/compare/v1.3.3...v1.3.4) (2026-11-28)
 
 
