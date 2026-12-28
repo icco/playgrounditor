@@ -1,3 +1,10 @@
+## [1.3.10](https://github.com/icco/[secure]/compare/v1.3.9...v1.3.10) (2026-12-28)
+
+### Bug Fixes
+
+* **ci:** cut a major release for untyped breaking commits ([#39](https://github.com/icco/[secure]/issues/39)) ([c54f354](https://github.com/icco/[secure]/commit/c54f3544d31b7c2dfcdeea42e185ffa24cf2ec14))
+* **ci:** list every commit type in release notes ([#38](https://github.com/icco/[secure]/issues/38)) ([f53fad1](https://github.com/icco/[secure]/commit/f53fad158d21aff125ceacc0c9ff416d86078acc))
+
 ## [1.3.9](https://github.com/icco/[secure]/compare/v1.3.8...v1.3.9) (2026-12-27)
 
 ## [1.3.8](https://github.com/icco/[secure]/compare/v1.3.7...v1.3.8) (2026-12-26)
