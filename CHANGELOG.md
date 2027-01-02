@@ -1,3 +1,9 @@
+## [1.3.11](https://github.com/icco/[secure]/compare/v1.3.10...v1.3.11) (2027-01-02)
+
+### Miscellaneous Chores
+
+* **deps:** bump minimatch from 11.0.23 to 11.0.31 ([#40](https://github.com/icco/[secure]/issues/40)) ([2aabef9](https://github.com/icco/[secure]/commit/2aabef97f9ee1ad521bc5943bbb36ddf7eeaa144))
+
 ## [1.3.10](https://github.com/icco/[secure]/compare/v1.3.9...v1.3.10) (2026-12-28)
 
 ### Bug Fixes
